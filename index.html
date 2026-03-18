@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>LoopMaster - Privacy Policy</title>
+  <title>LoopMaster - Support</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap');
 
@@ -106,16 +106,6 @@
     .content { display: none; }
     .content.active { display: block; }
 
-    .last-updated {
-      font-size: 13px;
-      color: var(--text-muted);
-      margin-bottom: 40px;
-      padding: 12px 16px;
-      background: var(--surface);
-      border-radius: 8px;
-      border-left: 3px solid var(--accent);
-    }
-
     h2 {
       font-size: 20px;
       font-weight: 700;
@@ -142,34 +132,6 @@
       font-weight: 300;
     }
 
-    ul {
-      margin-bottom: 16px;
-      padding-left: 24px;
-    }
-
-    li {
-      margin-bottom: 8px;
-      font-weight: 300;
-      color: var(--text);
-    }
-
-    li::marker {
-      color: var(--accent);
-    }
-
-    .highlight-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 20px 24px;
-      margin: 24px 0;
-    }
-
-    .highlight-box p {
-      margin-bottom: 0;
-      font-weight: 400;
-    }
-
     a {
       color: var(--accent);
       text-decoration: none;
@@ -179,6 +141,135 @@
 
     a:hover {
       border-bottom-color: var(--accent);
+    }
+
+    /* Contact Card */
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+      margin: 24px 0;
+      text-align: center;
+    }
+
+    .contact-card .email-icon {
+      font-size: 36px;
+      margin-bottom: 12px;
+    }
+
+    .contact-card .email-link {
+      font-size: 18px;
+      font-weight: 500;
+      color: var(--accent);
+      display: inline-block;
+      margin-bottom: 8px;
+    }
+
+    .contact-card .email-note {
+      font-size: 13px;
+      color: var(--text-muted);
+      font-weight: 300;
+    }
+
+    /* FAQ */
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin-bottom: 12px;
+      overflow: hidden;
+    }
+
+    .faq-question {
+      width: 100%;
+      padding: 18px 24px;
+      background: none;
+      border: none;
+      color: var(--heading);
+      font-size: 15px;
+      font-weight: 500;
+      font-family: inherit;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: background 0.2s;
+    }
+
+    .faq-question:hover {
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    .faq-question .arrow {
+      font-size: 12px;
+      color: var(--text-muted);
+      transition: transform 0.3s ease;
+    }
+
+    .faq-item.open .faq-question .arrow {
+      transform: rotate(180deg);
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease, padding 0.3s ease;
+    }
+
+    .faq-item.open .faq-answer {
+      max-height: 300px;
+      padding: 0 24px 18px;
+    }
+
+    .faq-answer p {
+      font-size: 14px;
+      font-weight: 300;
+      color: var(--text);
+      margin-bottom: 0;
+    }
+
+    /* Feature list */
+    .features {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin: 24px 0;
+    }
+
+    .feature-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      text-align: center;
+    }
+
+    .feature-item .icon {
+      font-size: 24px;
+      margin-bottom: 8px;
+    }
+
+    .feature-item .label {
+      font-size: 13px;
+      color: var(--text);
+      font-weight: 400;
+    }
+
+    /* Nav links */
+    .nav-links {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      margin-top: 32px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    .nav-links a {
+      font-size: 13px;
+      color: var(--text-muted);
     }
 
     /* Footer */
@@ -202,6 +293,7 @@
       .header h1 { font-size: 24px; }
       h2 { font-size: 18px; }
       body { font-size: 15px; }
+      .features { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -211,7 +303,7 @@
     <div class="header">
       <div class="app-icon">♪</div>
       <h1>LoopMaster</h1>
-      <p class="subtitle">Privacy Policy / 隱私權政策</p>
+      <p class="subtitle">Support / 支援中心</p>
     </div>
 
     <div class="lang-toggle">
@@ -222,99 +314,215 @@
     <!-- ═══ 中文版 ═══ -->
     <div id="content-zh" class="content active">
 
-      <div class="last-updated">最後更新日期：2026 年 3 月 18 日</div>
+      <h2>聯絡我們</h2>
+      <p>如果您在使用 LoopMaster 時遇到任何問題，或有功能建議，歡迎來信：</p>
 
-      <h2>概述</h2>
-      <p>LoopMaster 是一款音檔段落重複播放工具，專為語言學習和音樂練習設計。我們非常重視您的隱私，本政策說明我們如何處理您的資料。</p>
-
-      <div class="highlight-box">
-        <p>LoopMaster 不收集、不傳輸、不儲存任何個人資料。您的所有音檔和使用資料完全保留在您的裝置上。</p>
+      <div class="contact-card">
+        <div class="email-icon">✉</div>
+        <a class="email-link" href="mailto:app4u.service@gmail.com">app4u.service@gmail.com</a>
+        <p class="email-note">我們通常會在 48 小時內回覆</p>
       </div>
 
-      <h2>資料收集</h2>
-      <p>LoopMaster 不會收集以下任何資訊：</p>
-      <ul>
-        <li>個人身份資訊（姓名、電子郵件、電話號碼等）</li>
-        <li>位置資訊</li>
-        <li>使用行為分析資料</li>
-        <li>裝置識別碼或廣告識別碼</li>
-        <li>您匯入的音檔內容</li>
-      </ul>
+      <h2>功能簡介</h2>
+      <div class="features">
+        <div class="feature-item">
+          <div class="icon">🎵</div>
+          <div class="label">多格式音檔匯入</div>
+        </div>
+        <div class="feature-item">
+          <div class="icon">🔖</div>
+          <div class="label">段落標記與命名</div>
+        </div>
+        <div class="feature-item">
+          <div class="icon">🔁</div>
+          <div class="label">多種循環播放模式</div>
+        </div>
+        <div class="feature-item">
+          <div class="icon">⚡</div>
+          <div class="label">速度與音高調整</div>
+        </div>
+        <div class="feature-item">
+          <div class="icon">📝</div>
+          <div class="label">書籤與筆記</div>
+        </div>
+        <div class="feature-item">
+          <div class="icon">📤</div>
+          <div class="label">段落匯出</div>
+        </div>
+      </div>
 
-      <h2>本地儲存</h2>
-      <p>以下資料僅儲存在您的裝置本地，開發者無法存取：</p>
-      <ul>
-        <li>您匯入的音檔</li>
-        <li>您建立的段落標記、書籤和筆記</li>
-        <li>播放設定（速度、音高、循環模式等）</li>
-        <li>資料夾組織結構</li>
-      </ul>
-      <p>刪除 App 時，以上所有資料將一併從您的裝置移除。</p>
+      <h2>常見問題</h2>
 
-      <h2>內購（In-App Purchase）</h2>
-      <p>LoopMaster 提供 Pro 版本的內購解鎖功能。所有付款交易均由 Apple 處理，開發者不會接觸或儲存任何付款資訊（如信用卡號碼、Apple ID 等）。</p>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>支援哪些音檔格式？</span>
+          <span class="arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          <p>LoopMaster 支援 MP3、M4A、AAC、WAV、FLAC、AIFF、ALAC 等主流音頻格式。</p>
+        </div>
+      </div>
 
-      <h2>第三方服務</h2>
-      <p>LoopMaster 不整合任何第三方分析、廣告追蹤或社群媒體 SDK。App 不會與任何外部伺服器通訊。</p>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>如何匯入音檔？</span>
+          <span class="arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          <p>您可以透過 iOS 檔案 App 選取檔案、從其他 App 使用「分享」功能傳入、或從 iTunes 音樂庫匯入無 DRM 保護的音樂。</p>
+        </div>
+      </div>
 
-      <h2>兒童隱私</h2>
-      <p>LoopMaster 不會刻意收集任何 13 歲以下兒童的個人資訊。由於 App 不收集任何使用者資料，因此不存在兒童資料收集的問題。</p>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>為什麼有些 Apple Music 歌曲無法匯入？</span>
+          <span class="arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          <p>Apple Music 訂閱的歌曲受 DRM 保護，無法被第三方 App 進行音頻處理（變速、變調等）。只有從 iTunes Store 購買的無 DRM 歌曲或您自己匯入的音檔可以使用。</p>
+        </div>
+      </div>
 
-      <h2>政策變更</h2>
-      <p>若本隱私權政策有所更新，我們將在此頁面發布修訂版本並更新日期。建議您定期查看本頁面以了解最新資訊。</p>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>刪除 App 後資料會消失嗎？</span>
+          <span class="arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          <p>是的。所有音檔、段落標記、筆記和設定都儲存在您的裝置上。刪除 App 將會移除所有資料。建議在刪除前匯出重要的段落音檔。</p>
+        </div>
+      </div>
 
-      <h2>聯絡我們</h2>
-      <p>如果您對本隱私權政策有任何疑問，請透過以下方式聯絡我們：</p>
-      <p>電子郵件：<a href="mailto:your-email@example.com">your-email@example.com</a></p>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>如何恢復已購買的 Pro 版本？</span>
+          <span class="arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          <p>在 App 內的購買頁面中點選「恢復購買」按鈕，系統會自動從 App Store 恢復您之前的購買記錄，無需重新付費。</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>支援背景播放嗎？</span>
+          <span class="arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          <p>支援。LoopMaster Pro 版本支援背景播放、鎖屏控制，以及耳機線控操作（上/下一段落、播放/暫停）。</p>
+        </div>
+      </div>
+
+      <div class="nav-links">
+        <a href="./privacy.html">隱私權政策</a>
+      </div>
     </div>
 
     <!-- ═══ English Version ═══ -->
     <div id="content-en" class="content">
 
-      <div class="last-updated">Last Updated: March 18, 2026</div>
+      <h2>Contact Us</h2>
+      <p>If you encounter any issues with LoopMaster or have feature suggestions, feel free to reach out:</p>
 
-      <h2>Overview</h2>
-      <p>LoopMaster is an audio segment loop player designed for language learning and music practice. We take your privacy seriously. This policy explains how we handle your data.</p>
-
-      <div class="highlight-box">
-        <p>LoopMaster does not collect, transmit, or store any personal data. All your audio files and usage data remain entirely on your device.</p>
+      <div class="contact-card">
+        <div class="email-icon">✉</div>
+        <a class="email-link" href="mailto:app4u.service@gmail.com">app4u.service@gmail.com</a>
+        <p class="email-note">We typically respond within 48 hours</p>
       </div>
 
-      <h2>Data Collection</h2>
-      <p>LoopMaster does not collect any of the following:</p>
-      <ul>
-        <li>Personal identification information (name, email, phone number, etc.)</li>
-        <li>Location data</li>
-        <li>Usage analytics or behavioral data</li>
-        <li>Device identifiers or advertising identifiers</li>
-        <li>Content of your imported audio files</li>
-      </ul>
+      <h2>Features</h2>
+      <div class="features">
+        <div class="feature-item">
+          <div class="icon">🎵</div>
+          <div class="label">Multi-format audio import</div>
+        </div>
+        <div class="feature-item">
+          <div class="icon">🔖</div>
+          <div class="label">Segment markers & labels</div>
+        </div>
+        <div class="feature-item">
+          <div class="icon">🔁</div>
+          <div class="label">Multiple loop modes</div>
+        </div>
+        <div class="feature-item">
+          <div class="icon">⚡</div>
+          <div class="label">Speed & pitch control</div>
+        </div>
+        <div class="feature-item">
+          <div class="icon">📝</div>
+          <div class="label">Bookmarks & notes</div>
+        </div>
+        <div class="feature-item">
+          <div class="icon">📤</div>
+          <div class="label">Segment export</div>
+        </div>
+      </div>
 
-      <h2>Local Storage</h2>
-      <p>The following data is stored only on your device and is not accessible to the developer:</p>
-      <ul>
-        <li>Your imported audio files</li>
-        <li>Segment markers, bookmarks, and notes you create</li>
-        <li>Playback settings (speed, pitch, loop mode, etc.)</li>
-        <li>Folder organization structure</li>
-      </ul>
-      <p>When you delete the app, all of the above data is removed from your device.</p>
+      <h2>FAQ</h2>
 
-      <h2>In-App Purchases</h2>
-      <p>LoopMaster offers a Pro version unlock through in-app purchase. All payment transactions are processed by Apple. The developer does not access or store any payment information (such as credit card numbers or Apple ID).</p>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>What audio formats are supported?</span>
+          <span class="arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          <p>LoopMaster supports MP3, M4A, AAC, WAV, FLAC, AIFF, ALAC, and other major audio formats.</p>
+        </div>
+      </div>
 
-      <h2>Third-Party Services</h2>
-      <p>LoopMaster does not integrate any third-party analytics, ad tracking, or social media SDKs. The app does not communicate with any external servers.</p>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>How do I import audio files?</span>
+          <span class="arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          <p>You can import files through the iOS Files app, share audio from other apps using the Share Extension, or import DRM-free music from your iTunes library.</p>
+        </div>
+      </div>
 
-      <h2>Children's Privacy</h2>
-      <p>LoopMaster does not knowingly collect personal information from children under 13. Since the app does not collect any user data, there are no children's data collection concerns.</p>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>Why can't I import some Apple Music songs?</span>
+          <span class="arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          <p>Apple Music subscription tracks are DRM-protected and cannot be processed by third-party apps for speed/pitch changes. Only DRM-free tracks purchased from the iTunes Store or your own imported audio files are supported.</p>
+        </div>
+      </div>
 
-      <h2>Changes to This Policy</h2>
-      <p>If this privacy policy is updated, we will post the revised version on this page and update the date. We recommend checking this page periodically for the latest information.</p>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>Will my data be lost if I delete the app?</span>
+          <span class="arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          <p>Yes. All audio files, segment markers, notes, and settings are stored locally on your device. Deleting the app will remove all data. We recommend exporting important segment audio before deletion.</p>
+        </div>
+      </div>
 
-      <h2>Contact Us</h2>
-      <p>If you have any questions about this privacy policy, please contact us at:</p>
-      <p>Email: <a href="mailto:your-email@example.com">your-email@example.com</a></p>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>How do I restore my Pro purchase?</span>
+          <span class="arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          <p>Tap the "Restore Purchase" button on the purchase screen. The system will automatically restore your previous purchase from the App Store at no additional charge.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>Does it support background playback?</span>
+          <span class="arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          <p>Yes. LoopMaster Pro supports background playback, lock screen controls, and headphone controls (next/previous segment, play/pause).</p>
+        </div>
+      </div>
+
+      <div class="nav-links">
+        <a href="./privacy.html">Privacy Policy</a>
+      </div>
     </div>
 
     <div class="footer">
@@ -328,6 +536,11 @@
       document.querySelectorAll('.lang-btn').forEach(el => el.classList.remove('active'));
       document.getElementById('content-' + lang).classList.add('active');
       document.querySelector('[onclick="switchLang(\'' + lang + '\')"]').classList.add('active');
+    }
+
+    function toggleFaq(btn) {
+      const item = btn.parentElement;
+      item.classList.toggle('open');
     }
   </script>
 </body>

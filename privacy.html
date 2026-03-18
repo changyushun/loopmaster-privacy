@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LoopMaster - Privacy Policy</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap');
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --bg: #0E0E14; --surface: #16161F; --border: #2A2A3A;
+      --text: #D4D4DC; --text-muted: #8888A0; --heading: #F0F0F5;
+      --accent: #4A90D9; --accent-dim: rgba(74, 144, 217, 0.12);
+    }
+    body { font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--bg); color: var(--text); line-height: 1.8; font-size: 16px; -webkit-font-smoothing: antialiased; }
+    .container { max-width: 720px; margin: 0 auto; padding: 60px 24px 80px; }
+    .header { text-align: center; margin-bottom: 56px; padding-bottom: 40px; border-bottom: 1px solid var(--border); }
+    .app-icon { width: 72px; height: 72px; background: linear-gradient(135deg, #4A90D9 0%, #2C5F9E 100%); border-radius: 16px; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center; font-size: 32px; color: white; box-shadow: 0 8px 24px rgba(74, 144, 217, 0.25); }
+    .header h1 { font-size: 28px; font-weight: 700; color: var(--heading); letter-spacing: -0.02em; margin-bottom: 8px; }
+    .header .subtitle { font-size: 15px; color: var(--text-muted); font-weight: 300; }
+    .lang-toggle { display: flex; justify-content: center; gap: 8px; margin-bottom: 48px; }
+    .lang-btn { padding: 8px 20px; border-radius: 8px; border: 1px solid var(--border); background: transparent; color: var(--text-muted); font-size: 14px; font-family: inherit; cursor: pointer; transition: all 0.2s ease; }
+    .lang-btn.active { background: var(--accent-dim); border-color: var(--accent); color: var(--accent); }
+    .lang-btn:hover:not(.active) { border-color: var(--text-muted); color: var(--text); }
+    .content { display: none; }
+    .content.active { display: block; }
+    .last-updated { font-size: 13px; color: var(--text-muted); margin-bottom: 40px; padding: 12px 16px; background: var(--surface); border-radius: 8px; border-left: 3px solid var(--accent); }
+    h2 { font-size: 20px; font-weight: 700; color: var(--heading); margin-top: 40px; margin-bottom: 16px; letter-spacing: -0.01em; }
+    h2::before { content: ''; display: inline-block; width: 4px; height: 20px; background: var(--accent); border-radius: 2px; margin-right: 12px; vertical-align: middle; }
+    p { margin-bottom: 16px; color: var(--text); font-weight: 300; }
+    ul { margin-bottom: 16px; padding-left: 24px; }
+    li { margin-bottom: 8px; font-weight: 300; color: var(--text); }
+    li::marker { color: var(--accent); }
+    .highlight-box { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px 24px; margin: 24px 0; }
+    .highlight-box p { margin-bottom: 0; font-weight: 400; }
+    a { color: var(--accent); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color 0.2s; }
+    a:hover { border-bottom-color: var(--accent); }
+    .footer { margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--border); text-align: center; color: var(--text-muted); font-size: 13px; font-weight: 300; }
+    .footer p { color: var(--text-muted); font-size: 13px; }
+    @media (max-width: 480px) { .container { padding: 40px 20px 60px; } .header h1 { font-size: 24px; } h2 { font-size: 18px; } body { font-size: 15px; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="app-icon">&#9834;</div>
+      <h1>LoopMaster</h1>
+      <p class="subtitle">Privacy Policy / 隱私權政策</p>
+    </div>
+    <div class="lang-toggle">
+      <button class="lang-btn active" onclick="switchLang('zh')">中文</button>
+      <button class="lang-btn" onclick="switchLang('en')">English</button>
+    </div>
+
+    <div id="content-zh" class="content active">
+      <div class="last-updated">最後更新日期：2026 年 3 月 18 日</div>
+      <h2>概述</h2>
+      <p>LoopMaster 是一款音檔段落重複播放工具，專為語言學習和音樂練習設計。我們非常重視您的隱私，本政策說明我們如何處理您的資料。</p>
+      <div class="highlight-box"><p>LoopMaster 不收集、不傳輸、不儲存任何個人資料。您的所有音檔和使用資料完全保留在您的裝置上。</p></div>
+      <h2>資料收集</h2>
+      <p>LoopMaster 不會收集以下任何資訊：</p>
+      <ul>
+        <li>個人身份資訊（姓名、電子郵件、電話號碼等）</li>
+        <li>位置資訊</li>
+        <li>使用行為分析資料</li>
+        <li>裝置識別碼或廣告識別碼</li>
+        <li>您匯入的音檔內容</li>
+      </ul>
+      <h2>本地儲存</h2>
+      <p>以下資料僅儲存在您的裝置本地，開發者無法存取：</p>
+      <ul>
+        <li>您匯入的音檔</li>
+        <li>您建立的段落標記、書籤和筆記</li>
+        <li>播放設定（速度、音高、循環模式等）</li>
+        <li>資料夾組織結構</li>
+      </ul>
+      <p>刪除 App 時，以上所有資料將一併從您的裝置移除。</p>
+      <h2>內購（In-App Purchase）</h2>
+      <p>LoopMaster 提供 Pro 版本的內購解鎖功能。所有付款交易均由 Apple 處理，開發者不會接觸或儲存任何付款資訊（如信用卡號碼、Apple ID 等）。</p>
+      <h2>第三方服務</h2>
+      <p>LoopMaster 不整合任何第三方分析、廣告追蹤或社群媒體 SDK。App 不會與任何外部伺服器通訊。</p>
+      <h2>兒童隱私</h2>
+      <p>LoopMaster 不會刻意收集任何 13 歲以下兒童的個人資訊。由於 App 不收集任何使用者資料，因此不存在兒童資料收集的問題。</p>
+      <h2>政策變更</h2>
+      <p>若本隱私權政策有所更新，我們將在此頁面發布修訂版本並更新日期。建議您定期查看本頁面以了解最新資訊。</p>
+      <h2>聯絡我們</h2>
+      <p>如果您對本隱私權政策有任何疑問，請透過以下方式聯絡我們：</p>
+      <p>電子郵件：<a href="mailto:app4u.service@gmail.com">app4u.service@gmail.com</a></p>
+    </div>
+
+    <div id="content-en" class="content">
+      <div class="last-updated">Last Updated: March 18, 2026</div>
+      <h2>Overview</h2>
+      <p>LoopMaster is an audio segment loop player designed for language learning and music practice. We take your privacy seriously. This policy explains how we handle your data.</p>
+      <div class="highlight-box"><p>LoopMaster does not collect, transmit, or store any personal data. All your audio files and usage data remain entirely on your device.</p></div>
+      <h2>Data Collection</h2>
+      <p>LoopMaster does not collect any of the following:</p>
+      <ul>
+        <li>Personal identification information (name, email, phone number, etc.)</li>
+        <li>Location data</li>
+        <li>Usage analytics or behavioral data</li>
+        <li>Device identifiers or advertising identifiers</li>
+        <li>Content of your imported audio files</li>
+      </ul>
+      <h2>Local Storage</h2>
+      <p>The following data is stored only on your device and is not accessible to the developer:</p>
+      <ul>
+        <li>Your imported audio files</li>
+        <li>Segment markers, bookmarks, and notes you create</li>
+        <li>Playback settings (speed, pitch, loop mode, etc.)</li>
+        <li>Folder organization structure</li>
+      </ul>
+      <p>When you delete the app, all of the above data is removed from your device.</p>
+      <h2>In-App Purchases</h2>
+      <p>LoopMaster offers a Pro version unlock through in-app purchase. All payment transactions are processed by Apple. The developer does not access or store any payment information (such as credit card numbers or Apple ID).</p>
+      <h2>Third-Party Services</h2>
+      <p>LoopMaster does not integrate any third-party analytics, ad tracking, or social media SDKs. The app does not communicate with any external servers.</p>
+      <h2>Children's Privacy</h2>
+      <p>LoopMaster does not knowingly collect personal information from children under 13. Since the app does not collect any user data, there are no children's data collection concerns.</p>
+      <h2>Changes to This Policy</h2>
+      <p>If this privacy policy is updated, we will post the revised version on this page and update the date. We recommend checking this page periodically for the latest information.</p>
+      <h2>Contact Us</h2>
+      <p>If you have any questions about this privacy policy, please contact us at:</p>
+      <p>Email: <a href="mailto:app4u.service@gmail.com">app4u.service@gmail.com</a></p>
+    </div>
+
+    <div class="footer"><p>&copy; 2026 LoopMaster. All rights reserved.</p></div>
+  </div>
+  <script>
+    function switchLang(lang) {
+      document.querySelectorAll('.content').forEach(function(el) { el.classList.remove('active'); });
+      document.querySelectorAll('.lang-btn').forEach(function(el) { el.classList.remove('active'); });
+      document.getElementById('content-' + lang).classList.add('active');
+      document.querySelector('[onclick="switchLang(\'' + lang + '\')"]').classList.add('active');
+    }
+  </script>
+</body>
+</html>
