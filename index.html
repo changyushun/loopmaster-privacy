@@ -6,306 +6,73 @@
   <title>LoopMaster - Support</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap');
-
     * { margin: 0; padding: 0; box-sizing: border-box; }
-
     :root {
-      --bg: #0E0E14;
-      --surface: #16161F;
-      --border: #2A2A3A;
-      --text: #D4D4DC;
-      --text-muted: #8888A0;
-      --heading: #F0F0F5;
-      --accent: #4A90D9;
-      --accent-dim: rgba(74, 144, 217, 0.12);
+      --bg: #0E0E14; --surface: #16161F; --border: #2A2A3A;
+      --text: #D4D4DC; --text-muted: #8888A0; --heading: #F0F0F5;
+      --accent: #4A90D9; --accent-dim: rgba(74, 144, 217, 0.12);
+      --green: #34D399; --green-dim: rgba(52, 211, 153, 0.12);
     }
-
-    body {
-      font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.8;
-      font-size: 16px;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    .container {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 60px 24px 80px;
-    }
-
-    /* Header */
-    .header {
-      text-align: center;
-      margin-bottom: 56px;
-      padding-bottom: 40px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .app-icon {
-      width: 72px;
-      height: 72px;
-      background: linear-gradient(135deg, #4A90D9 0%, #2C5F9E 100%);
-      border-radius: 16px;
-      margin: 0 auto 20px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 32px;
-      color: white;
-      box-shadow: 0 8px 24px rgba(74, 144, 217, 0.25);
-    }
-
-    .header h1 {
-      font-size: 28px;
-      font-weight: 700;
-      color: var(--heading);
-      letter-spacing: -0.02em;
-      margin-bottom: 8px;
-    }
-
-    .header .subtitle {
-      font-size: 15px;
-      color: var(--text-muted);
-      font-weight: 300;
-    }
-
-    /* Language Toggle */
-    .lang-toggle {
-      display: flex;
-      justify-content: center;
-      gap: 8px;
-      margin-bottom: 48px;
-    }
-
-    .lang-btn {
-      padding: 8px 20px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background: transparent;
-      color: var(--text-muted);
-      font-size: 14px;
-      font-family: inherit;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-
-    .lang-btn.active {
-      background: var(--accent-dim);
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-
-    .lang-btn:hover:not(.active) {
-      border-color: var(--text-muted);
-      color: var(--text);
-    }
-
-    /* Content sections */
+    body { font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--bg); color: var(--text); line-height: 1.8; font-size: 16px; -webkit-font-smoothing: antialiased; }
+    .container { max-width: 720px; margin: 0 auto; padding: 60px 24px 80px; }
+    .header { text-align: center; margin-bottom: 56px; padding-bottom: 40px; border-bottom: 1px solid var(--border); }
+    .app-icon { width: 72px; height: 72px; background: linear-gradient(135deg, #4A90D9 0%, #2C5F9E 100%); border-radius: 16px; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center; font-size: 32px; color: white; box-shadow: 0 8px 24px rgba(74, 144, 217, 0.25); }
+    .header h1 { font-size: 28px; font-weight: 700; color: var(--heading); letter-spacing: -0.02em; margin-bottom: 8px; }
+    .header .subtitle { font-size: 15px; color: var(--text-muted); font-weight: 300; }
+    .lang-toggle { display: flex; justify-content: center; gap: 8px; margin-bottom: 48px; }
+    .lang-btn { padding: 8px 20px; border-radius: 8px; border: 1px solid var(--border); background: transparent; color: var(--text-muted); font-size: 14px; font-family: inherit; cursor: pointer; transition: all 0.2s ease; }
+    .lang-btn.active { background: var(--accent-dim); border-color: var(--accent); color: var(--accent); }
+    .lang-btn:hover:not(.active) { border-color: var(--text-muted); color: var(--text); }
     .content { display: none; }
     .content.active { display: block; }
+    h2 { font-size: 20px; font-weight: 700; color: var(--heading); margin-top: 40px; margin-bottom: 16px; letter-spacing: -0.01em; }
+    h2::before { content: ''; display: inline-block; width: 4px; height: 20px; background: var(--accent); border-radius: 2px; margin-right: 12px; vertical-align: middle; }
+    p { margin-bottom: 16px; color: var(--text); font-weight: 300; }
+    a { color: var(--accent); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color 0.2s; }
+    a:hover { border-bottom-color: var(--accent); }
+    .contact-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 28px; margin: 24px 0; text-align: center; }
+    .contact-card .email-icon { font-size: 36px; margin-bottom: 12px; }
+    .contact-card .email-link { font-size: 18px; font-weight: 500; color: var(--accent); display: inline-block; margin-bottom: 8px; }
+    .contact-card .email-note { font-size: 13px; color: var(--text-muted); font-weight: 300; }
+    .features { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 24px 0; }
+    .feature-item { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px; text-align: center; }
+    .feature-item .icon { font-size: 24px; margin-bottom: 8px; }
+    .feature-item .label { font-size: 13px; color: var(--text); font-weight: 400; }
 
-    h2 {
-      font-size: 20px;
-      font-weight: 700;
-      color: var(--heading);
-      margin-top: 40px;
-      margin-bottom: 16px;
-      letter-spacing: -0.01em;
-    }
+    /* Comparison Table */
+    .compare-table { width: 100%; border-collapse: separate; border-spacing: 0; margin: 24px 0; border-radius: 12px; overflow: hidden; border: 1px solid var(--border); }
+    .compare-table th, .compare-table td { padding: 14px 18px; text-align: left; font-size: 14px; border-bottom: 1px solid var(--border); }
+    .compare-table th { background: var(--surface); color: var(--heading); font-weight: 600; font-size: 13px; text-transform: uppercase; letter-spacing: 0.05em; }
+    .compare-table th:nth-child(2), .compare-table td:nth-child(2) { text-align: center; width: 100px; }
+    .compare-table th:nth-child(3), .compare-table td:nth-child(3) { text-align: center; width: 100px; }
+    .compare-table td { background: var(--bg); color: var(--text); font-weight: 300; }
+    .compare-table tr:last-child td { border-bottom: none; }
+    .compare-table .check { color: var(--green); font-weight: 700; font-size: 16px; }
+    .compare-table .limit { color: var(--text-muted); font-size: 12px; font-weight: 400; }
+    .compare-table .pro-badge { background: var(--accent-dim); color: var(--accent); padding: 2px 8px; border-radius: 4px; font-size: 11px; font-weight: 600; }
 
-    h2::before {
-      content: '';
-      display: inline-block;
-      width: 4px;
-      height: 20px;
-      background: var(--accent);
-      border-radius: 2px;
-      margin-right: 12px;
-      vertical-align: middle;
-    }
-
-    p {
-      margin-bottom: 16px;
-      color: var(--text);
-      font-weight: 300;
-    }
-
-    a {
-      color: var(--accent);
-      text-decoration: none;
-      border-bottom: 1px solid transparent;
-      transition: border-color 0.2s;
-    }
-
-    a:hover {
-      border-bottom-color: var(--accent);
-    }
-
-    /* Contact Card */
-    .contact-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 28px;
-      margin: 24px 0;
-      text-align: center;
-    }
-
-    .contact-card .email-icon {
-      font-size: 36px;
-      margin-bottom: 12px;
-    }
-
-    .contact-card .email-link {
-      font-size: 18px;
-      font-weight: 500;
-      color: var(--accent);
-      display: inline-block;
-      margin-bottom: 8px;
-    }
-
-    .contact-card .email-note {
-      font-size: 13px;
-      color: var(--text-muted);
-      font-weight: 300;
-    }
-
-    /* FAQ */
-    .faq-item {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      margin-bottom: 12px;
-      overflow: hidden;
-    }
-
-    .faq-question {
-      width: 100%;
-      padding: 18px 24px;
-      background: none;
-      border: none;
-      color: var(--heading);
-      font-size: 15px;
-      font-weight: 500;
-      font-family: inherit;
-      text-align: left;
-      cursor: pointer;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      transition: background 0.2s;
-    }
-
-    .faq-question:hover {
-      background: rgba(255, 255, 255, 0.03);
-    }
-
-    .faq-question .arrow {
-      font-size: 12px;
-      color: var(--text-muted);
-      transition: transform 0.3s ease;
-    }
-
-    .faq-item.open .faq-question .arrow {
-      transform: rotate(180deg);
-    }
-
-    .faq-answer {
-      max-height: 0;
-      overflow: hidden;
-      transition: max-height 0.3s ease, padding 0.3s ease;
-    }
-
-    .faq-item.open .faq-answer {
-      max-height: 300px;
-      padding: 0 24px 18px;
-    }
-
-    .faq-answer p {
-      font-size: 14px;
-      font-weight: 300;
-      color: var(--text);
-      margin-bottom: 0;
-    }
-
-    /* Feature list */
-    .features {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
-      margin: 24px 0;
-    }
-
-    .feature-item {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 16px;
-      text-align: center;
-    }
-
-    .feature-item .icon {
-      font-size: 24px;
-      margin-bottom: 8px;
-    }
-
-    .feature-item .label {
-      font-size: 13px;
-      color: var(--text);
-      font-weight: 400;
-    }
-
-    /* Nav links */
-    .nav-links {
-      display: flex;
-      justify-content: center;
-      gap: 24px;
-      margin-top: 32px;
-      padding-top: 24px;
-      border-top: 1px solid var(--border);
-    }
-
-    .nav-links a {
-      font-size: 13px;
-      color: var(--text-muted);
-    }
-
-    /* Footer */
-    .footer {
-      margin-top: 64px;
-      padding-top: 32px;
-      border-top: 1px solid var(--border);
-      text-align: center;
-      color: var(--text-muted);
-      font-size: 13px;
-      font-weight: 300;
-    }
-
-    .footer p {
-      color: var(--text-muted);
-      font-size: 13px;
-    }
-
-    @media (max-width: 480px) {
-      .container { padding: 40px 20px 60px; }
-      .header h1 { font-size: 24px; }
-      h2 { font-size: 18px; }
-      body { font-size: 15px; }
-      .features { grid-template-columns: 1fr; }
-    }
+    .faq-item { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; margin-bottom: 12px; overflow: hidden; }
+    .faq-question { width: 100%; padding: 18px 24px; background: none; border: none; color: var(--heading); font-size: 15px; font-weight: 500; font-family: inherit; text-align: left; cursor: pointer; display: flex; justify-content: space-between; align-items: center; transition: background 0.2s; }
+    .faq-question:hover { background: rgba(255, 255, 255, 0.03); }
+    .faq-question .arrow { font-size: 12px; color: var(--text-muted); transition: transform 0.3s ease; }
+    .faq-item.open .faq-question .arrow { transform: rotate(180deg); }
+    .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.3s ease, padding 0.3s ease; }
+    .faq-item.open .faq-answer { max-height: 300px; padding: 0 24px 18px; }
+    .faq-answer p { font-size: 14px; font-weight: 300; color: var(--text); margin-bottom: 0; }
+    .nav-links { display: flex; justify-content: center; gap: 24px; margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--border); }
+    .nav-links a { font-size: 13px; color: var(--text-muted); }
+    .footer { margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--border); text-align: center; color: var(--text-muted); font-size: 13px; font-weight: 300; }
+    .footer p { color: var(--text-muted); font-size: 13px; }
+    @media (max-width: 480px) { .container { padding: 40px 20px 60px; } .header h1 { font-size: 24px; } h2 { font-size: 18px; } body { font-size: 15px; } .features { grid-template-columns: 1fr; } .compare-table th, .compare-table td { padding: 10px 12px; font-size: 13px; } }
   </style>
 </head>
 <body>
   <div class="container">
-
     <div class="header">
-      <div class="app-icon">♪</div>
+      <div class="app-icon">&#9834;</div>
       <h1>LoopMaster</h1>
       <p class="subtitle">Support / 支援中心</p>
     </div>
-
     <div class="lang-toggle">
       <button class="lang-btn active" onclick="switchLang('zh')">中文</button>
       <button class="lang-btn" onclick="switchLang('en')">English</button>
@@ -316,9 +83,8 @@
 
       <h2>聯絡我們</h2>
       <p>如果您在使用 LoopMaster 時遇到任何問題，或有功能建議，歡迎來信：</p>
-
       <div class="contact-card">
-        <div class="email-icon">✉</div>
+        <div class="email-icon">&#9993;</div>
         <a class="email-link" href="mailto:app4u.service@gmail.com">app4u.service@gmail.com</a>
         <p class="email-note">我們通常會在 48 小時內回覆</p>
       </div>
@@ -326,37 +92,93 @@
       <h2>功能簡介</h2>
       <div class="features">
         <div class="feature-item">
-          <div class="icon">🎵</div>
+          <div class="icon">&#127925;</div>
           <div class="label">多格式音檔匯入</div>
         </div>
         <div class="feature-item">
-          <div class="icon">🔖</div>
+          <div class="icon">&#128278;</div>
           <div class="label">段落標記與命名</div>
         </div>
         <div class="feature-item">
-          <div class="icon">🔁</div>
+          <div class="icon">&#128257;</div>
           <div class="label">多種循環播放模式</div>
         </div>
         <div class="feature-item">
-          <div class="icon">⚡</div>
+          <div class="icon">&#9889;</div>
           <div class="label">速度與音高調整</div>
         </div>
-        <div class="feature-item">
-          <div class="icon">📝</div>
-          <div class="label">書籤與筆記</div>
-        </div>
-        <div class="feature-item">
-          <div class="icon">📤</div>
-          <div class="label">段落匯出</div>
-        </div>
       </div>
+
+      <h2>免費版 vs 專業版</h2>
+      <table class="compare-table">
+        <tr>
+          <th>功能</th>
+          <th>免費版</th>
+          <th>Pro</th>
+        </tr>
+        <tr>
+          <td>音檔匯入數量</td>
+          <td><span class="limit">最多 3 個</span></td>
+          <td><span class="check">&#10003;</span> 無限</td>
+        </tr>
+        <tr>
+          <td>每個檔案的段落標記</td>
+          <td><span class="limit">最多 2 個</span></td>
+          <td><span class="check">&#10003;</span> 無限</td>
+        </tr>
+        <tr>
+          <td>播放設定組合</td>
+          <td><span class="limit">1 組</span></td>
+          <td><span class="check">&#10003;</span> 無限</td>
+        </tr>
+        <tr>
+          <td>波形顯示</td>
+          <td><span class="check">&#10003;</span></td>
+          <td><span class="check">&#10003;</span></td>
+        </tr>
+        <tr>
+          <td>速度調整</td>
+          <td><span class="check">&#10003;</span></td>
+          <td><span class="check">&#10003;</span></td>
+        </tr>
+        <tr>
+          <td>音高調整</td>
+          <td></td>
+          <td><span class="check">&#10003;</span></td>
+        </tr>
+        <tr>
+          <td>多段落循環</td>
+          <td></td>
+          <td><span class="check">&#10003;</span></td>
+        </tr>
+        <tr>
+          <td>漸進速度模式</td>
+          <td></td>
+          <td><span class="check">&#10003;</span></td>
+        </tr>
+        <tr>
+          <td>段落間暫停設定</td>
+          <td></td>
+          <td><span class="check">&#10003;</span></td>
+        </tr>
+        <tr>
+          <td>背景播放與鎖屏控制</td>
+          <td></td>
+          <td><span class="check">&#10003;</span></td>
+        </tr>
+        <tr>
+          <td>資料夾管理</td>
+          <td></td>
+          <td><span class="check">&#10003;</span></td>
+        </tr>
+      </table>
 
       <h2>常見問題</h2>
 
       <div class="faq-item">
         <button class="faq-question" onclick="toggleFaq(this)">
           <span>支援哪些音檔格式？</span>
-          <span class="arrow">▼</span>
+          <span class="arrow">&#9660;</span>
         </button>
         <div class="faq-answer">
           <p>LoopMaster 支援 MP3、M4A、AAC、WAV、FLAC、AIFF、ALAC 等主流音頻格式。</p>
@@ -366,7 +188,7 @@
       <div class="faq-item">
         <button class="faq-question" onclick="toggleFaq(this)">
           <span>如何匯入音檔？</span>
-          <span class="arrow">▼</span>
+          <span class="arrow">&#9660;</span>
         </button>
         <div class="faq-answer">
           <p>您可以透過 iOS 檔案 App 選取檔案、從其他 App 使用「分享」功能傳入、或從 iTunes 音樂庫匯入無 DRM 保護的音樂。</p>
@@ -376,7 +198,7 @@
       <div class="faq-item">
         <button class="faq-question" onclick="toggleFaq(this)">
           <span>為什麼有些 Apple Music 歌曲無法匯入？</span>
-          <span class="arrow">▼</span>
+          <span class="arrow">&#9660;</span>
         </button>
         <div class="faq-answer">
           <p>Apple Music 訂閱的歌曲受 DRM 保護，無法被第三方 App 進行音頻處理（變速、變調等）。只有從 iTunes Store 購買的無 DRM 歌曲或您自己匯入的音檔可以使用。</p>
@@ -385,18 +207,28 @@
 
       <div class="faq-item">
         <button class="faq-question" onclick="toggleFaq(this)">
-          <span>刪除 App 後資料會消失嗎？</span>
-          <span class="arrow">▼</span>
+          <span>免費版有什麼限制？</span>
+          <span class="arrow">&#9660;</span>
         </button>
         <div class="faq-answer">
-          <p>是的。所有音檔、段落標記、筆記和設定都儲存在您的裝置上。刪除 App 將會移除所有資料。建議在刪除前匯出重要的段落音檔。</p>
+          <p>免費版可匯入最多 3 個音檔，每個檔案最多建立 2 個段落標記，以及使用 1 組播放設定。升級至 Pro 可解除所有限制。</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>刪除 App 後資料會消失嗎？</span>
+          <span class="arrow">&#9660;</span>
+        </button>
+        <div class="faq-answer">
+          <p>是的。所有音檔、段落標記和設定都儲存在您的裝置上。刪除 App 將會移除所有資料。</p>
         </div>
       </div>
 
       <div class="faq-item">
         <button class="faq-question" onclick="toggleFaq(this)">
           <span>如何恢復已購買的 Pro 版本？</span>
-          <span class="arrow">▼</span>
+          <span class="arrow">&#9660;</span>
         </button>
         <div class="faq-answer">
           <p>在 App 內的購買頁面中點選「恢復購買」按鈕，系統會自動從 App Store 恢復您之前的購買記錄，無需重新付費。</p>
@@ -406,7 +238,7 @@
       <div class="faq-item">
         <button class="faq-question" onclick="toggleFaq(this)">
           <span>支援背景播放嗎？</span>
-          <span class="arrow">▼</span>
+          <span class="arrow">&#9660;</span>
         </button>
         <div class="faq-answer">
           <p>支援。LoopMaster Pro 版本支援背景播放、鎖屏控制，以及耳機線控操作（上/下一段落、播放/暫停）。</p>
@@ -423,9 +255,8 @@
 
       <h2>Contact Us</h2>
       <p>If you encounter any issues with LoopMaster or have feature suggestions, feel free to reach out:</p>
-
       <div class="contact-card">
-        <div class="email-icon">✉</div>
+        <div class="email-icon">&#9993;</div>
         <a class="email-link" href="mailto:app4u.service@gmail.com">app4u.service@gmail.com</a>
         <p class="email-note">We typically respond within 48 hours</p>
       </div>
@@ -433,37 +264,93 @@
       <h2>Features</h2>
       <div class="features">
         <div class="feature-item">
-          <div class="icon">🎵</div>
+          <div class="icon">&#127925;</div>
           <div class="label">Multi-format audio import</div>
         </div>
         <div class="feature-item">
-          <div class="icon">🔖</div>
-          <div class="label">Segment markers & labels</div>
+          <div class="icon">&#128278;</div>
+          <div class="label">Segment markers &amp; labels</div>
         </div>
         <div class="feature-item">
-          <div class="icon">🔁</div>
+          <div class="icon">&#128257;</div>
           <div class="label">Multiple loop modes</div>
         </div>
         <div class="feature-item">
-          <div class="icon">⚡</div>
-          <div class="label">Speed & pitch control</div>
-        </div>
-        <div class="feature-item">
-          <div class="icon">📝</div>
-          <div class="label">Bookmarks & notes</div>
-        </div>
-        <div class="feature-item">
-          <div class="icon">📤</div>
-          <div class="label">Segment export</div>
+          <div class="icon">&#9889;</div>
+          <div class="label">Speed &amp; pitch control</div>
         </div>
       </div>
+
+      <h2>Free vs Pro</h2>
+      <table class="compare-table">
+        <tr>
+          <th>Feature</th>
+          <th>Free</th>
+          <th>Pro</th>
+        </tr>
+        <tr>
+          <td>Audio file imports</td>
+          <td><span class="limit">Up to 3</span></td>
+          <td><span class="check">&#10003;</span> Unlimited</td>
+        </tr>
+        <tr>
+          <td>Segments per file</td>
+          <td><span class="limit">Up to 2</span></td>
+          <td><span class="check">&#10003;</span> Unlimited</td>
+        </tr>
+        <tr>
+          <td>Playback presets</td>
+          <td><span class="limit">1 preset</span></td>
+          <td><span class="check">&#10003;</span> Unlimited</td>
+        </tr>
+        <tr>
+          <td>Waveform display</td>
+          <td><span class="check">&#10003;</span></td>
+          <td><span class="check">&#10003;</span></td>
+        </tr>
+        <tr>
+          <td>Speed control</td>
+          <td><span class="check">&#10003;</span></td>
+          <td><span class="check">&#10003;</span></td>
+        </tr>
+        <tr>
+          <td>Pitch control</td>
+          <td></td>
+          <td><span class="check">&#10003;</span></td>
+        </tr>
+        <tr>
+          <td>Multi-segment loop</td>
+          <td></td>
+          <td><span class="check">&#10003;</span></td>
+        </tr>
+        <tr>
+          <td>Progressive speed mode</td>
+          <td></td>
+          <td><span class="check">&#10003;</span></td>
+        </tr>
+        <tr>
+          <td>Gap between repeats</td>
+          <td></td>
+          <td><span class="check">&#10003;</span></td>
+        </tr>
+        <tr>
+          <td>Background playback &amp; lock screen</td>
+          <td></td>
+          <td><span class="check">&#10003;</span></td>
+        </tr>
+        <tr>
+          <td>Folder management</td>
+          <td></td>
+          <td><span class="check">&#10003;</span></td>
+        </tr>
+      </table>
 
       <h2>FAQ</h2>
 
       <div class="faq-item">
         <button class="faq-question" onclick="toggleFaq(this)">
           <span>What audio formats are supported?</span>
-          <span class="arrow">▼</span>
+          <span class="arrow">&#9660;</span>
         </button>
         <div class="faq-answer">
           <p>LoopMaster supports MP3, M4A, AAC, WAV, FLAC, AIFF, ALAC, and other major audio formats.</p>
@@ -473,7 +360,7 @@
       <div class="faq-item">
         <button class="faq-question" onclick="toggleFaq(this)">
           <span>How do I import audio files?</span>
-          <span class="arrow">▼</span>
+          <span class="arrow">&#9660;</span>
         </button>
         <div class="faq-answer">
           <p>You can import files through the iOS Files app, share audio from other apps using the Share Extension, or import DRM-free music from your iTunes library.</p>
@@ -483,7 +370,7 @@
       <div class="faq-item">
         <button class="faq-question" onclick="toggleFaq(this)">
           <span>Why can't I import some Apple Music songs?</span>
-          <span class="arrow">▼</span>
+          <span class="arrow">&#9660;</span>
         </button>
         <div class="faq-answer">
           <p>Apple Music subscription tracks are DRM-protected and cannot be processed by third-party apps for speed/pitch changes. Only DRM-free tracks purchased from the iTunes Store or your own imported audio files are supported.</p>
@@ -492,18 +379,28 @@
 
       <div class="faq-item">
         <button class="faq-question" onclick="toggleFaq(this)">
-          <span>Will my data be lost if I delete the app?</span>
-          <span class="arrow">▼</span>
+          <span>What are the Free version limitations?</span>
+          <span class="arrow">&#9660;</span>
         </button>
         <div class="faq-answer">
-          <p>Yes. All audio files, segment markers, notes, and settings are stored locally on your device. Deleting the app will remove all data. We recommend exporting important segment audio before deletion.</p>
+          <p>The Free version allows up to 3 audio files, 2 segment markers per file, and 1 playback preset. Upgrade to Pro to unlock all features with no limits.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>Will my data be lost if I delete the app?</span>
+          <span class="arrow">&#9660;</span>
+        </button>
+        <div class="faq-answer">
+          <p>Yes. All audio files, segment markers, and settings are stored locally on your device. Deleting the app will remove all data.</p>
         </div>
       </div>
 
       <div class="faq-item">
         <button class="faq-question" onclick="toggleFaq(this)">
           <span>How do I restore my Pro purchase?</span>
-          <span class="arrow">▼</span>
+          <span class="arrow">&#9660;</span>
         </button>
         <div class="faq-answer">
           <p>Tap the "Restore Purchase" button on the purchase screen. The system will automatically restore your previous purchase from the App Store at no additional charge.</p>
@@ -513,7 +410,7 @@
       <div class="faq-item">
         <button class="faq-question" onclick="toggleFaq(this)">
           <span>Does it support background playback?</span>
-          <span class="arrow">▼</span>
+          <span class="arrow">&#9660;</span>
         </button>
         <div class="faq-answer">
           <p>Yes. LoopMaster Pro supports background playback, lock screen controls, and headphone controls (next/previous segment, play/pause).</p>
@@ -525,22 +422,17 @@
       </div>
     </div>
 
-    <div class="footer">
-      <p>&copy; 2026 LoopMaster. All rights reserved.</p>
-    </div>
+    <div class="footer"><p>&copy; 2026 LoopMaster. All rights reserved.</p></div>
   </div>
-
   <script>
     function switchLang(lang) {
-      document.querySelectorAll('.content').forEach(el => el.classList.remove('active'));
-      document.querySelectorAll('.lang-btn').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.content').forEach(function(el) { el.classList.remove('active'); });
+      document.querySelectorAll('.lang-btn').forEach(function(el) { el.classList.remove('active'); });
       document.getElementById('content-' + lang).classList.add('active');
       document.querySelector('[onclick="switchLang(\'' + lang + '\')"]').classList.add('active');
     }
-
     function toggleFaq(btn) {
-      const item = btn.parentElement;
-      item.classList.toggle('open');
+      btn.parentElement.classList.toggle('open');
     }
   </script>
 </body>
